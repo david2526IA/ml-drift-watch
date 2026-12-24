@@ -29,3 +29,5 @@ pytest -q
 ## License
 
 MIT
+
+**Autor** [David (@david2526IA)](https://github.com/david2526IA)
